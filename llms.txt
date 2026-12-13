@@ -1,0 +1,1 @@
+# ask-free\n> Stdlib-only CLI asking a question through an ordered fallback chain of OpenAI-compatible LLM routes defined in a local JSON config. Keys via env vars only. Entry point: ask_free.py; example config: routes.example.json; design: docs/ARCHITECTURE.md.\n

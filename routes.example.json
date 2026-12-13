@@ -1,0 +1,8 @@
+[
+  {"label": "example-a", "base_url": "https://api.example-a.invalid/v1",
+   "api_key_env": "EXAMPLE_A_API_KEY", "model": "example-model-1"},
+  {"label": "example-b", "base_url": "https://api.example-b.invalid/v1",
+   "api_key_env": "EXAMPLE_B_API_KEY", "model": "example-model-2"},
+  {"label": "local", "base_url": "http://127.0.0.1:11434/v1",
+   "api_key_env": "LOCAL_API_KEY", "model": "example-local-model"}
+]

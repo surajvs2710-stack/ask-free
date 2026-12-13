@@ -1,0 +1,1 @@
+# Contributing\n\nIssues and PRs welcome. Keep it stdlib-only, add a test for behaviour changes, and never include real routes, keys, or endpoints in commits, issues, or fixtures — use `.invalid` placeholders.\n
